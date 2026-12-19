@@ -22,7 +22,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
     [languages.en.params]
       author = "Yizao Tang"
-      description = "First-year PhD student in the School of Intelligence Science and Technology at [Peking University](https://www.pku.edu.cn/)."
+      description = "First-year PhD student at [Peking University](https://www.pku.edu.cn/). Focusing on Computer Graphics and Physically-based Visual Computing."
       motto = "All tragedy erased, I see only wonders."
     
     [[languages.en.menu.main]]
@@ -38,7 +38,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
       url = '#publications'
       weight = 3
     [[languages.en.menu.main]]
-      name = 'Education'
+      name = 'Educations'
       url = '#educations'
       weight = 5
       
