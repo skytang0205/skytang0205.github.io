@@ -15,21 +15,6 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
 *(\*: joint 1st authors, †: corresponding authors)*
 <div class="publication">
     <div class="teaser">
-        <img src="{{< teaser "SimDFKs.jpg" >}}" alt="SimDFKs simulations of vortices, smoke, and flow around obstacles">
-    </div>
-    <div class="details">
-        <p class="title"><a href="https://xjr01.github.io/SimDFKs/" target="_blank"><strong>SimDFKs: Divergence-Free Kernels as Spatial Representations for Flow Simulations</strong></a></p>
-        <p class="authors">Jingrui Xing<sup>*</sup>, <b>Yizao Tang</b><sup>*</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup>, Baoquan Chen<sup>†</sup></p>
-        <p class="venue">International Conference on Learning Representations (ICLR 2027)</p>
-        <p class="links">
-            <a href="https://xjr01.github.io/SimDFKs/" target="_blank">Project</a>
-            <a href="./pdf/SimDFKs.pdf" target="_blank">PDF</a>
-            <a href="https://xjr01.github.io/SimDFKs/#demos" target="_blank">Videos</a>
-        </p>
-    </div>
-</div>
-<div class="publication">
-    <div class="teaser">
         <img src="{{< teaser "DriveForge.png" "1020x480 TopLeft" "992x464 BottomRight" >}}" alt="DriveForge original and novel camera viewpoints on two vehicles">
     </div>
     <div class="details">
@@ -41,6 +26,21 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
             <a href="./pdf/DriveForge.pdf" target="_blank">PDF</a>
             <a href="https://github.com/linghaiCTL/DriveForge" target="_blank">Code</a>
             <a href="https://huggingface.co/Magnefic/DriveForge" target="_blank">Models</a>
+        </p>
+    </div>
+</div>
+<div class="publication">
+    <div class="teaser">
+        <img src="{{< teaser "SimDFKs.jpg" >}}" alt="SimDFKs simulations of vortices, smoke, and flow around obstacles">
+    </div>
+    <div class="details">
+        <p class="title"><a href="https://xjr01.github.io/SimDFKs/" target="_blank"><strong>SimDFKs: Divergence-Free Kernels as Spatial Representations for Flow Simulations</strong></a></p>
+        <p class="authors">Jingrui Xing<sup>*</sup>, <b>Yizao Tang</b><sup>*</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup>, Baoquan Chen<sup>†</sup></p>
+        <p class="venue">International Conference on Learning Representations (ICLR 2027)</p>
+        <p class="links">
+            <a href="https://xjr01.github.io/SimDFKs/" target="_blank">Project</a>
+            <a href="./pdf/SimDFKs.pdf" target="_blank">PDF</a>
+            <a href="https://www.bilibili.com/video/BV14UUezEEBP" target="_blank">bilibili</a>
         </p>
     </div>
 </div>
