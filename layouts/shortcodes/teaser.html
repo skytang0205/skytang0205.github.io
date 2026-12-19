@@ -1,0 +1,7 @@
+{{- $image := resources.Get (printf "images/%s" (.Get 0)) -}}
+{{- range after 1 .Params -}}
+    {{- $image = $image.Crop . -}}
+{{- end -}}
+{{- $thumb := $image.Fill "600x400 Center jpg q92" -}}
+{{- $thumb = resources.Copy (printf "img/%s.jpg" (path.BaseName (.Get 0))) $thumb -}}
+{{- $thumb.RelPermalink -}}

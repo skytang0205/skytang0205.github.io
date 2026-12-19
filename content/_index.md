@@ -8,38 +8,71 @@ I'm currently a fourth-year undergraduate student from School of EECS, Peking Un
 
 
 # 🔥 News {#news}
+- *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://xjr01.github.io/SimDFKs/) has been accepted to ICLR 2027.
 - *2025/08* &nbsp;🎉🎉 Our paper has been conditionally accepted to SIGGRAPH Asia 2025.
 
 # 📝 Publications {#publications}
 *(\*: joint 1st authors, †: corresponding authors)*
+<div class="publication">
+    <div class="teaser">
+        <img src="{{< teaser "SimDFKs.jpg" >}}" alt="SimDFKs simulations of vortices, smoke, and flow around obstacles">
+    </div>
+    <div class="details">
+        <p class="title"><a href="https://xjr01.github.io/SimDFKs/" target="_blank"><strong>SimDFKs: Divergence-Free Kernels as Spatial Representations for Flow Simulations</strong></a></p>
+        <p class="authors">Jingrui Xing<sup>*</sup>, <b>Yizao Tang</b><sup>*</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup>, Baoquan Chen<sup>†</sup></p>
+        <p class="venue">International Conference on Learning Representations (ICLR 2027)</p>
+        <p class="links">
+            <a href="https://xjr01.github.io/SimDFKs/" target="_blank">Project</a>
+            <a href="./pdf/SimDFKs.pdf" target="_blank">PDF</a>
+            <a href="https://xjr01.github.io/SimDFKs/#demos" target="_blank">Videos</a>
+        </p>
+    </div>
+</div>
+<div class="publication">
+    <div class="teaser">
+        <img src="{{< teaser "DriveForge.png" "1020x480 TopLeft" "992x464 BottomRight" >}}" alt="DriveForge original and novel camera viewpoints on two vehicles">
+    </div>
+    <div class="details">
+        <p class="title"><a href="https://arxiv.org/abs/2612.03708" target="_blank"><strong>DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation</strong></a></p>
+        <p class="authors">Tianle Chen, <b>Yizao Tang</b>, Junhao Wang, Suzhe Xu, Yiyang Tian, Qiyu Dai, Mengyu Chu, Pengshuai Wang, Baoquan Chen, Wenzheng Chen<sup>†</sup></p>
+        <p class="venue">arXiv preprint arXiv:2612.03708, 2026.</p>
+        <p class="links">
+            <a href="https://linghaictl.github.io/DriveForge/" target="_blank">Project</a>
+            <a href="./pdf/DriveForge.pdf" target="_blank">PDF</a>
+            <a href="https://github.com/linghaiCTL/DriveForge" target="_blank">Code</a>
+            <a href="https://huggingface.co/Magnefic/DriveForge" target="_blank">Models</a>
+        </p>
+    </div>
+</div>
 <div class="publication"> 
     <div class="teaser"> 
         <img src="./img/representative.jpg" alt="Project Teaser">
     </div> 
     <div class="details"> 
         <p class="title"> <a href="https://arxiv.org/abs/2504.00745" target="_blank"><strong>The Granule-In-Cell Method for Simulating Sand–Water Mixtures</strong></a> </p> 
-        <p class="authors"> <b>Yizao Tang</b><sup>*</sup>, Yuechen Zhu<sup>*</sup>, Xingyu Ni<sup>†</sup>, Baoquan Chen<sup>†</sup> 
+        <p class="authors"> <b>Yizao Tang</b><sup>*</sup>, Yuechen Zhu<sup>*</sup>, Xingyu Ni<sup>†</sup>, Baoquan Chen<sup>†</sup></p>
         <p class="venue"> ACM Transactions on Graphics (TOG) 44, 6, Article 265. December 2025. (SIGGRAPH Asia 2025)</p> 
         <p class="links"> 
             <a href="https://doi.org/10.1145/3763279" target="_blank">DOI</a>
-            <a href="https://arxiv.org/pdf/2504.00745" target="_blank">PDF</a>
+            <a href="./img/_SIGA_25_Revsion__Sand_Water_Coupling.pdf" target="_blank">PDF</a>
             <a href="https://www.youtube.com/watch?v=HLCx-NnaQhM" target="_blank">YouTube</a>
             <a href="https://www.bilibili.com/video/BV1C1JZziECX/" target="_blank">bilibili</a>
         </p> 
         </div> 
 </div>
 <style> 
-    .publication { display: flex; margin-bottom: -25px; margin-top: -25px; padding: 1em; background: #f9f9f9; border-radius: 8px; } 
-    .teaser { flex: 0 0 200px; margin-right: 1.5em; margin-top: 15px;} 
-    .teaser img { width: 100%; border: 1px solid #ddd; border-radius: 4px; }
-    .details { flex: 1; line-height: 1;} 
-    .title { font-size: 1em; margin-bottom: -50px; color: #2E86AB;}
-    .authors { font-size: 1em; margin-bottom: -50px;}, 
-    .venue { margin-bottom: -50px; color: #555; } 
-    /* .links { margin-top: -50px; } 
-    .links a {font-size: 1em; margin-right: 0.8em; text-decoration: none; color: #555; } */
-    .links { 
-            margin-top: 20px;
+    .publication { display: flex; gap: 1.5em; padding: 1em; background: #f9f9f9; border-radius: 8px; }
+    .dark-mode .publication { background: var(--background-color-light); }
+    .teaser { flex: 0 0 200px; }
+    .teaser img { display: block; width: 100%; border: 1px solid var(--border-color); border-radius: 4px; }
+    .details { flex: 1; line-height: 1.3; }
+    .publication p { margin: 0; }
+    .publication p + p { margin-top: 0.6em; }
+    @media (max-width: 640px), (min-width: 846px) and (max-width: 980px) {
+        .publication { flex-direction: column; gap: 0.8em; }
+        .teaser { flex: none; width: min(100%, 300px); }
+    }
+    .links {
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
