@@ -4,7 +4,7 @@ title: "Yizao Tang's Page"
 
 # About Me {#about-me}
 
-I'm currently a first-year PhD student in the School of Intelligence Science and Technology, Peking University, advised by Prof. [Baoquan Chen](https://cfcs.pku.edu.cn/baoquan/).  As a member of the [Visual Computing and Learning Lab](https://vcl.pku.edu.cn/), I was also advised and Prof. [Mengyu Chu](https://rachelcmy.github.io/). I'm interested in the simulation of Fluid and Solid materials and their interactions in Computer Graphics.
+I'm currently a first-year PhD student in the School of Intelligence Science and Technology, Peking University, advised by Prof. [Baoquan Chen](https://cfcs.pku.edu.cn/baoquan/).  As a member of the [Visual Computing and Learning Lab](https://vcl.pku.edu.cn/), I was also advised by Prof. [Mengyu Chu](https://rachelcmy.github.io/). Everything for simulation and simulation for everything.
 
 
 # 🔥 News {#news}
