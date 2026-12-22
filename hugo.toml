@@ -22,7 +22,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
     [languages.en.params]
       author = "Yizao Tang"
-      description = "First-year PhD student at [Peking University](https://www.pku.edu.cn/). Focusing on Computer Graphics and Physically-based Visual Computing."
+      description = "First-year PhD student at [Peking University](https://www.pku.edu.cn/). I study physically based visual computing and agentic simulation."
       motto = "All tragedy erased, I see only wonders."
     
     [[languages.en.menu.main]]
@@ -41,6 +41,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
       name = 'Educations'
       url = '#educations'
       weight = 5
+    [[languages.en.menu.main]]
+      name = 'CV'
+      url = '/pdf/yizao-tang-cv.pdf'
+      weight = 6
       
 [params]
   profilePicture = "images/avatar.jpg"

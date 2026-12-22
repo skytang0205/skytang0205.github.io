@@ -6,8 +6,11 @@ title: "Yizao Tang's Page"
 
 I'm currently a first-year PhD student in the School of Intelligence Science and Technology, Peking University, advised by Prof. [Baoquan Chen](https://cfcs.pku.edu.cn/baoquan/).  As a member of the [Visual Computing and Learning Lab](https://vcl.pku.edu.cn/), I was also advised by Prof. [Mengyu Chu](https://rachelcmy.github.io/). Everything for simulation and simulation for everything.
 
+<a href="/pdf/yizao-tang-cv.pdf" download><strong>Download CV (PDF)</strong></a>
+
 
 # 🔥 News {#news}
+- *2026/12* &nbsp; The [World Before Pixels](https://generative-physics.github.io/world-before-pixels/) project page is live, with side-by-side comparisons of physical simulations and generated videos.
 - *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://xjr01.github.io/SimDFKs/) has been accepted to ICLR 2027.
 - *2025/08* &nbsp;🎉🎉 Our paper has been conditionally accepted to SIGGRAPH Asia 2025.
 
@@ -26,6 +29,24 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
             <a href="./pdf/DriveForge.pdf" target="_blank">PDF</a>
             <a href="https://github.com/linghaiCTL/DriveForge" target="_blank">Code</a>
             <a href="https://huggingface.co/Magnefic/DriveForge" target="_blank">Models</a>
+        </p>
+    </div>
+</div>
+<div class="publication">
+    <div class="teaser">
+        <div class="simulation-pair">
+            <img src="/img/WorldBeforePixels.jpg" alt="World Before Pixels basketball bank shot, with the physical simulation above the generated video">
+            <img src="/img/WorldBeforePixels.jpg" alt="">
+        </div>
+    </div>
+    <div class="details">
+        <p class="title"><a href="https://generative-physics.github.io/world-before-pixels/" target="_blank" rel="noopener"><strong>World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis</strong></a></p>
+        <p class="authors">Ziyi Liu<sup>*</sup>, Bingrui Gong<sup>*</sup>, <b>Yizao Tang</b>, Xuxuan He, Jingrui Xing, Baoquan Chen<sup>†</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup></p>
+        <p class="venue">OpenReview, 2026</p>
+        <p class="links">
+            <a href="https://generative-physics.github.io/world-before-pixels/" target="_blank" rel="noopener">Project</a>
+            <a href="https://generative-physics.github.io/world-before-pixels/World-Before-Pixels.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="https://generative-physics.github.io/world-before-pixels/assets/downloads/supplementary_video.mp4" target="_blank" rel="noopener">Video</a>
         </p>
     </div>
 </div>
@@ -65,6 +86,10 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
     .dark-mode .publication { background: var(--background-color-light); }
     .teaser { flex: 0 0 200px; }
     .teaser img { display: block; width: 100%; border: 1px solid var(--border-color); border-radius: 4px; }
+    /* The project poster places the simulation and generated frame side by side. */
+    .simulation-pair { overflow: hidden; border-radius: 4px; }
+    .simulation-pair img { width: 200%; max-width: none; aspect-ratio: 5 / 1; object-fit: cover; border: 0; border-radius: 0; }
+    .simulation-pair img + img { margin-left: -100%; }
     .details { flex: 1; line-height: 1.3; }
     .publication p { margin: 0; }
     .publication p + p { margin-top: 0.6em; }
