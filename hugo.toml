@@ -38,6 +38,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
       url = '#publications'
       weight = 3
     [[languages.en.menu.main]]
+      name = 'Honors'
+      url = '#honors-and-awards'
+      weight = 4
+    [[languages.en.menu.main]]
       name = 'Educations'
       url = '#educations'
       weight = 5

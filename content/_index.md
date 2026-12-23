@@ -10,7 +10,7 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
 
 
 # 🔥 News {#news}
-- *2026/12* &nbsp; The [World Before Pixels](https://generative-physics.github.io/world-before-pixels/) project page is live, with side-by-side comparisons of physical simulations and generated videos.
+- *2026/12* &nbsp; [World Before Pixels](https://arxiv.org/abs/2612.37228) is now on arXiv. The [project page](https://generative-physics.github.io/world-before-pixels/) compares physical simulations and generated videos side by side.
 - *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://xjr01.github.io/SimDFKs/) has been accepted to ICLR 2027.
 - *2025/08* &nbsp;🎉🎉 Our paper has been conditionally accepted to SIGGRAPH Asia 2025.
 
@@ -40,12 +40,12 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
         </div>
     </div>
     <div class="details">
-        <p class="title"><a href="https://generative-physics.github.io/world-before-pixels/" target="_blank" rel="noopener"><strong>World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis</strong></a></p>
+        <p class="title"><a href="https://arxiv.org/abs/2612.37228" target="_blank" rel="noopener"><strong>World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis</strong></a></p>
         <p class="authors">Ziyi Liu<sup>*</sup>, Bingrui Gong<sup>*</sup>, <b>Yizao Tang</b>, Xuxuan He, Jingrui Xing, Baoquan Chen<sup>†</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup></p>
-        <p class="venue">OpenReview, 2026</p>
+        <p class="venue">arXiv preprint arXiv:2612.37228, 2026.</p>
         <p class="links">
             <a href="https://generative-physics.github.io/world-before-pixels/" target="_blank" rel="noopener">Project</a>
-            <a href="https://generative-physics.github.io/world-before-pixels/World-Before-Pixels.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="https://arxiv.org/pdf/2612.37228" target="_blank" rel="noopener">PDF</a>
             <a href="https://generative-physics.github.io/world-before-pixels/assets/downloads/supplementary_video.mp4" target="_blank" rel="noopener">Video</a>
         </p>
     </div>
@@ -122,7 +122,8 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
 </style>
 
 # 🎖 Honors and Awards {#honors-and-awards}
--  *2019/11* &nbsp; Silver Medal in 33th Chinese Chemistry Olympiad (CChO)
+- *2024/08* &nbsp; **Second Prize in both the Simulation and Physical Robot tracks**, Humanoid Robot Innovation Challenge, National Finals of the 26th China Robotics & AI Competition.
+- *2019/11* &nbsp; **Silver Medal**, 33rd Chinese Chemistry Olympiad (CChO).
 
 # 📖 Educations Experience {#educations}
 - *2026.09 - Present* &nbsp;**PhD Student** &nbsp;\|&nbsp; [School of Intelligence Science and Technology, Peking University](https://sist.pku.edu.cn/), China
