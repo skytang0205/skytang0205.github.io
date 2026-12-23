@@ -10,7 +10,6 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
 
 
 # 🔥 News {#news}
-- *2026/12* &nbsp; [World Before Pixels](https://arxiv.org/abs/2612.37228) is now on arXiv. The [project page](https://generative-physics.github.io/world-before-pixels/) compares physical simulations and generated videos side by side.
 - *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://xjr01.github.io/SimDFKs/) has been accepted to ICLR 2027.
 - *2025/08* &nbsp;🎉🎉 Our paper has been conditionally accepted to SIGGRAPH Asia 2025.
 
