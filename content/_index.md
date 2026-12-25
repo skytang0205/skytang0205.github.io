@@ -10,7 +10,7 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
 
 
 # 🔥 News {#news}
-- *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://xjr01.github.io/SimDFKs/) has been accepted to ICLR 2027.
+- *2026/12* &nbsp;🎉🎉 Our paper [SimDFKs](https://arxiv.org/abs/2601.17693) has been accepted to ICLR 2027.
 - *2025/08* &nbsp;🎉🎉 Our paper has been conditionally accepted to SIGGRAPH Asia 2025.
 
 # 📝 Publications {#publications}
@@ -54,12 +54,13 @@ I'm currently a first-year PhD student in the School of Intelligence Science and
         <img src="{{< teaser "SimDFKs.jpg" >}}" alt="SimDFKs simulations of vortices, smoke, and flow around obstacles">
     </div>
     <div class="details">
-        <p class="title"><a href="https://xjr01.github.io/SimDFKs/" target="_blank"><strong>SimDFKs: Divergence-Free Kernels as Spatial Representations for Flow Simulations</strong></a></p>
+        <p class="title"><a href="https://arxiv.org/abs/2601.17693" target="_blank" rel="noopener"><strong>SimDFKs: Divergence-Free Kernels as Spatial Representations for Flow Simulations</strong></a></p>
         <p class="authors">Jingrui Xing<sup>*</sup>, <b>Yizao Tang</b><sup>*</sup>, Xingyu Ni<sup>†</sup>, Mengyu Chu<sup>†</sup>, Baoquan Chen<sup>†</sup></p>
         <p class="venue">International Conference on Learning Representations (ICLR 2027)</p>
         <p class="links">
             <a href="https://xjr01.github.io/SimDFKs/" target="_blank">Project</a>
-            <a href="./pdf/SimDFKs.pdf" target="_blank">PDF</a>
+            <a href="https://arxiv.org/abs/2601.17693" target="_blank" rel="noopener">arXiv:2601.17693</a>
+            <a href="https://arxiv.org/pdf/2601.17693v2" target="_blank" rel="noopener">PDF</a>
             <a href="https://www.bilibili.com/video/BV14UUezEEBP" target="_blank">bilibili</a>
         </p>
     </div>
